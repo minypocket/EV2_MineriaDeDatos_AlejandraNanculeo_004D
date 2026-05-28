@@ -1,0 +1,112 @@
+﻿character_name;character_title;character_rarity;character_element;character_weapon;character_ascension_bonus_stat;character_baseHP;character_baseATK;character_baseDEF;character_region;character_gender;character_roles;character_affiliation;aoe_elemental_skill;aoe_burst
+Aino;Clinky-Clank Gadgets-A-Gogo;4 Stars;Hydro;Claymore;Elemental Mastery;11975.96;30391;64946;Nod-Krai;Female;"Off-Field;DPS";"Clink-Clank Krumkake Craftshop;Conch Gang";ST;AoE
+Albedo;Kreideprinz;5 Stars;Geo;Sword;Geo DMG Bonus;14165.60;30764;93842;Mondstadt;Male;"Off-Field;DPS";"Knights of Favonius;Yae Publishing House";ST;AoE
+Alhaitham;Admonishing Instruction;5 Stars;Dendro;Sword;Dendro DMG Bonus;14296.76;38382;83717;Sumeru;Male;"On-Field;DPS";"Sumeru Akademiya;Haravatat";ST;AoE
+Aloy;Savior From Another World;5 Stars;Cryo;Bow;Cryo DMG Bonus;11673.50;28654;72440;Another World;Female;"On-Field;DPS";"Wandering Heroine;Adventurers' Guild";ST;AoE
+Amber;Gliding Champion;4 Stars;Pyro;Bow;ATK;10115.61;27992;64216;Mondstadt;Female;"Off-Field;DPS";;AoE;AoE
+Arataki Itto;Hanamizaka Heroics;5 Stars;Geo;Claymore;CRIT Rate;13772.11;27834;102733;Inazuma;Male;"On-Field;DPS";;ST;ST
+Arlecchino;Dire Balemoon;5 Stars;Pyro;Polearm;CRIT DMG;14034.43;41898;81906;Snezhnaya;Female;"On-Field;DPS";"Fatui;House of the Hearth;Eleven Fatui Harbingers";AoE;AoE
+Baizhu;Beyond Mortality;5 Stars;Dendro;Catalyst;HP;14296.76;23586;53507;Liyue;Male;"Off-Field;Support;Survivability";;AoE;ST
+Barbara;Shining Idol;4 Stars;Hydro;Catalyst;HP;10464.43;19994;71514;Mondstadt;Female;"Off-Field;Survivability";;AoE;AoE
+Beidou;Uncrowned Lord of the Ocean;4 Stars;Electro;Claymore;Electro DMG Bonus;13952.57;28258;69325;Liyue;Female;"Off-Field;DPS;Survivability";;AoE;AoE
+Bennett;Trial by Fire;4 Stars;Pyro;Sword;Energy Recharge;13254.94;23993;82460;Mondstadt;Male;"Off-Field;Support;Survivability";"Adventurers' Guild;Benny's Adventure Team";ST;AoE
+Candace;Golden Vow;4 Stars;Hydro;Polearm;HP;11627.14;26659;72973;Sumeru;Female;"Off-Field;Support";;ST;ST
+Charlotte;Lens of Verity;4 Stars;Cryo;Catalyst;ATK;11510.87;21727;58379;Fontaine;Female;"Off-Field;Survivability";;ST;AoE
+Chasca;Skyborne Arbiter;5 Stars;Anemo;Bow;CRIT Rate;10493.03;42484;65854;Natlan;Female;"On-Field;DPS";;ST;AoE
+Chevreuse;Executor of Justice;4 Stars;Pyro;Polearm;HP;12789.86;24259;64654;Fontaine;Female;"Off-Field;Support;Survivability";;ST;AoE
+Chiori;The Thundering Seamstress;5 Stars;Geo;Sword;CRIT Rate;12250.62;39554;102074;Inazuma;Female;"Off-Field;DPS";"Court of Fontaine;Chioriya Boutique";ST;AoE
+Chongyun;Frozen Ardor;4 Stars;Cryo;Claymore;ATK;11743.41;27992;69325;Liyue;Male;"Off-Field;DPS;Support";;AoE;AoE
+Citlali;Obsidian Opalstar;5 Stars;Cryo;Catalyst;Elemental Mastery;12460.48;15528;81742;Natlan;Female;"Off-Field;Support;Survivability";;AoE;AoE
+Clorinde;Candlebearer, Shadowhunter;5 Stars;Electro;Sword;CRIT Rate;13877.04;41312;83964;Fontaine;Female;"On-Field;DPS";;ST;AoE
+Collei;Sprout of Rebirth;4 Stars;Dendro;Bow;ATK;10464.43;25059;64216;Sumeru;Female;"Off-Field;DPS";"Gandharva Ville;Forest Rangers";AoE;AoE
+Cyno;Judicator of Secrets;5 Stars;Electro;Polearm;CRIT DMG;13378.62;38968;92031;Sumeru;Male;"On-Field;DPS";"Temple of Silence;Matra;Spantamad";ST;AoE
+Dahlia;Ode and Oblation;4 Stars;Hydro;Sword;HP;13371.21;23726;59838;Mondstadt;Male;"Off-Field;Survivability";;ST;AoE
+Dehya;Flame-Mane;5 Stars;Pyro;Claymore;HP;16788.85;32522;67254;Sumeru;Female;"Off-Field;DPS;Survivability";"The Eremites;Blazing Beasts;Corps of Thirty";AoE;ST
+Diluc;The Dark Side of Dawn;5 Stars;Pyro;Claymore;CRIT Rate;13903.27;41019;83964;Mondstadt;Male;"On-Field;DPS";"Dawn Winery;Unnamed intelligence organization;Knights of Favonius;Ragnvindr Clan";ST;AoE
+Diona;Kätzlein Cocktail;4 Stars;Cryo;Bow;Cryo DMG Bonus;10231.89;26659;64216;Mondstadt;Female;"Off-Field;Survivability";"The Cat's Tail;Kätzlein Bloodline";ST;AoE
+Dori;Treasure of Dream Garden;4 Stars;Electro;Claymore;HP;13254.94;27992;77352;Sumeru;Female;"Off-Field;Survivability";;AoE;AoE
+Emilie;A Thousand Scents Traced;5 Stars;Dendro;Polearm;CRIT DMG;14532.85;41019;78202;Fontaine;Female;"Off-Field;DPS";"Court of Fontaine;Maison Gardiennage";AoE;AoE
+Escoffier;Tasteful Excellence;5 Stars;Cryo;Polearm;CRIT Rate;14296.76;42484;78367;Fontaine;Female;"Off-Field;DPS;Support;Survivability";"Fontaine;Hotel Debord";ST;AoE
+Eula;Dance of the Shimmering Wave;5 Stars;Cryo;Claymore;CRIT DMG;14165.60;41898;80425;Mondstadt;Female;"On-Field;DPS";"Knights of Favonius;Lawrence Clan";AoE;AoE
+Faruzan;Enigmatic Machinist;4 Stars;Anemo;Bow;ATK;10231.89;24659;67135;Sumeru;Female;"Off-Field;Support";;AoE;AoE
+Fischl;Prinzessin der Verurteilung!;4 Stars;Electro;Bow;ATK;9824.94;30657;63487;Mondstadt;Female;"Off-Field;DPS";;ST;ST
+Flins;Shadowy Lights, Stranger Wights;5 Stars;Electro;Polearm;CRIT DMG;13378.62;43070;86598;Nod-Krai;Male;"On-Field;DPS";"Lightkeepers;Snowland Fae";AoE;AoE
+Freminet;Yearning for Unseen Depths;4 Stars;Cryo;Claymore;ATK;12906.13;31990;75746;Fontaine;Male;"On-Field;DPS";"Hotel Bouffes d'ete;House of the Hearth;Fatui";ST;AoE
+Furina;Endless Solo of Solitude;5 Stars;Hydro;Sword;CRIT Rate;16395.36;29885;74498;Fontaine;Female;"Off-Field;DPS;Support;Survivability";"Court of Fontaine;Opera Epiclese;The Seven";AoE;AoE
+Gaming;Leonine Vanguard;4 Stars;Pyro;Claymore;ATK;12208.50;37855;75162;Liyue;Male;"On-Field;DPS";"Sword and Strongbox Secure Transport Agency;Mighty Mythical Beasts";AoE;AoE
+Ganyu;Plenilune Gaze;5 Stars;Cryo;Bow;CRIT DMG;10493.03;41019;67501;Liyue;Female;"On-Field;DPS";"Yuehai Pavilion;Liyue Qixing Employees;Adepti";AoE;AoE
+Gorou;Canine Warrior;4 Stars;Geo;Bow;Geo DMG Bonus;10231.89;22926;69325;Inazuma;Male;"Off-Field;Support";"Watatsumi Island;Watatsumi Army;Yae Publishing House";AoE;AoE
+Hu Tao;Fragrance in Thaw;5 Stars;Pyro;Polearm;CRIT DMG;16657.69;13038;93842;Liyue;Female;"On-Field;DPS";"Wangsheng Funeral Parlor;Hu Family";ST;AoE
+Iansan;Tempered in Molten Stone;4 Stars;Electro;Polearm;ATK;11394.60;32257;68230;Natlan;Female;"Off-Field;Support;Survivability";;AoE;AoE
+Ifa;In the Wake of Wandering Winds;4 Stars;Anemo;Catalyst;Elemental Mastery;10778.36;22393;64727;Natlan;Male;"On-Field;Support;Survivability";;AoE;AoE
+Ineffa;Boom Boom Thunderwave;5 Stars;Electro;Polearm;CRIT Rate;13509.78;40433;88656;Nod-Krai;Female;"Off-Field;DPS;Survivability";"Clink-Clank Krumkake Craftshop;Thirteen Sovereign Lords";AoE;AoE
+Jean;Dandelion Knight;5 Stars;Anemo;Sword;Healing Bonus;15739.55;29299;82318;Mondstadt;Female;"Off-Field;Survivability";"Knights of Favonius;Four Winds;Gunnhildr Clan";ST;AoE
+Kachina;Mottled Gold Yet Unsmelted;4 Stars;Geo;Polearm;Geo DMG Bonus;12615.45;27192;84722;Natlan;Female;"Off-Field;DPS";;AoE;AoE
+Kaedehara Kazuha;Scarlet Leaves Pursue Wild Waves;5 Stars;Anemo;Sword;Elemental Mastery;14296.76;36331;86434;Inazuma;Male;"Off-Field;Support";"The Crux;Kaedehara Clan;Watatsumi Army";AoE;AoE
+Kaeya;Frostwind Swordsman;4 Stars;Cryo;Sword;Energy Recharge;12441.04;27992;84649;Mondstadt;Male;"Off-Field;DPS";"Knights of Favonius;Khaenri'ah;Alberich Clan";AoE;AoE
+Kamisato Ayaka;Frostflake Heron;5 Stars;Cryo;Sword;CRIT DMG;13772.11;41898;83964;Inazuma;Female;"On-Field;DPS";"Yashiro Commission;Kamisato Clan";AoE;AoE
+Kamisato Ayato;Pillar of Fortitude;5 Stars;Hydro;Sword;CRIT DMG;14690.25;36624;82318;Inazuma;Male;"On-Field;DPS";"Yashiro Commission;Kamisato Clan;Shuumatsuban";AoE;AoE
+Kaveh;Empyrean Reflection;4 Stars;Dendro;Claymore;Elemental Mastery;12789.86;29325;80271;Sumeru;Male;"On-Field;DPS";"Independent Design Studio;Kshahrewar";ST;AoE
+Keqing;Driving Thunder;5 Stars;Electro;Sword;CRIT DMG;14034.43;39554;85611;Liyue;Female;"On-Field;DPS";;ST;AoE
+Kinich;Turnfire Hunt;5 Stars;Dendro;Claymore;CRIT DMG;13772.11;40726;85858;Natlan;Male;"On-Field;DPS";;ST;AoE
+Kirara;Cat Upon the Eaves;4 Stars;Dendro;Sword;HP;13022.40;27992;58379;Inazuma;Female;"Off-Field;Survivability";;ST;AoE
+Klee;Fleeing Sunlight;5 Stars;Pyro;Catalyst;Pyro DMG Bonus;11017.69;38089;65854;Mondstadt;Female;"On-Field;DPS";;AoE;AoE
+Kujou Sara;Crowfeather Kaburaya;4 Stars;Electro;Bow;ATK;10231.89;24526;67135;Inazuma;Female;"Off-Field;Support";;ST;AoE
+Kuki Shinobu;Mender of Tribulations;4 Stars;Electro;Sword;HP;13138.67;26659;80271;Inazuma;Female;"Off-Field;Survivability";"Arataki Gang;Kuki Clan;Grand Narukami Shrine";AoE;AoE
+Lan Yan;Spring Woven From Jade;4 Stars;Anemo;Catalyst;ATK;9883.07;31457;62027;Liyue;Female;"Off-Field;DPS;Survivability";"Chenyu Vale;Chenyu Vale Artisans Association";ST;AoE
+Lauma;Evermoon's Sacrament Song;5 Stars;Dendro;Catalyst;Elemental Mastery;11411.17;31233;71617;Nod-Krai;Female;"Off-Field;Support";;AoE;AoE
+Layla;Fantastical Evening Star;4 Stars;Cryo;Sword;HP;11859.69;27192;70054;Sumeru;Female;"Off-Field;Survivability";;ST;AoE
+Lisa;Witch of Purple Rose;4 Stars;Electro;Catalyst;Elemental Mastery;10231.89;29058;61298;Mondstadt;Female;"Off-Field;DPS";"Knights of Favonius;Spantamad";AoE;AoE
+Lynette;Elegance in the Shadows;4 Stars;Anemo;Sword;Anemo DMG Bonus;13254.94;29058;76111;Fontaine;Female;"Off-Field;DPS";"Hotel Bouffes d'ete;House of the Hearth;Fatui";ST;AoE
+Lyney;Spectacle of Phantasmagoria;5 Stars;Pyro;Bow;CRIT Rate;11804.66;38968;57623;Fontaine;Male;"On-Field;DPS";"Hotel Bouffes d'ete;House of the Hearth;Fatui";AoE;AoE
+Mavuika;Night-Igniting Flame;5 Stars;Pyro;Claymore;CRIT DMG;13444.20;43949;84787;Natlan;Female;"On-Field;Off-Field;DPS;Support";"Huitztlan;Speaker's Chamber;The Seven";ST;AoE
+Mika;Coordinates of Clear Frost;4 Stars;Cryo;Polearm;HP;13371.21;27992;76257;Mondstadt;Male;"Off-Field;Support;Survivability";;ST;AoE
+Mona;Astral Reflection;5 Stars;Hydro;Catalyst;Energy Recharge;11148.85;35159;69970;Mondstadt;Female;"Off-Field;Support";"Mondstadt;The Steambird";ST;AoE
+Mualani;Splish-Splash Wavechaser;5 Stars;Hydro;Catalyst;CRIT Rate;16264.20;22267;61080;Natlan;Female;"On-Field;DPS";"Meztli;Leisurely Puffer";ST;AoE
+Nahida;Physic of Purity;5 Stars;Dendro;Catalyst;Elemental Mastery;11096.38;36624;67501;Sumeru;Female;"Off-Field;DPS;Support";"Sumeru City;The Seven;Sumeru Akademiya";ST;AoE
+Navia;Helm of the Radiant Rose;5 Stars;Geo;Claymore;CRIT DMG;13549.13;43070;84952;Fontaine;Female;"On-Field;DPS";"Spina di Rosula;House of Caspar";AoE;AoE
+Neuvillette;Ordainer of Inexorable Judgment;5 Stars;Hydro;Catalyst;CRIT DMG;15739.55;25519;61738;Fontaine;Male;"On-Field;DPS";"Court of Fontaine;Marechaussee Phantom;Palais Mermonia;Seven Sovereigns";ST;AoE
+Nilou;Dance of Lotuslight;5 Stars;Hydro;Sword;HP;16264.20;28127;78037;Sumeru;Female;"Off-Field;DPS;Support";;ST;AoE
+Ningguang;Eclipsing Star;4 Stars;Geo;Catalyst;Geo DMG Bonus;10464.43;26659;61298;Liyue;Female;"On-Field;DPS";;ST;AoE
+Noelle;Chivalric Blossom;4 Stars;Geo;Claymore;DEF;12906.13;23993;85379;Mondstadt;Female;"On-Field;DPS;Survivability";;ST;AoE
+Ororon;Shadow of the Night-Wind;4 Stars;Electro;Bow;ATK;9883.07;30657;62757;Natlan;Male;"Off-Field;DPS";"Mictlan;Fatui";AoE;AoE
+Qiqi;Icy Resurrection;5 Stars;Cryo;Sword;Healing Bonus;13247.45;35159;98781;Liyue;Female;"Off-Field;Survivability";"Bubu Pharmacy;Adepti";AoE;AoE
+Raiden Shogun;Plane of Euthymia;5 Stars;Electro;Polearm;Energy Recharge;13824.57;41312;84540;Inazuma;Female;"On-Field;DPS;Support";"Inazuma City;Inazuma Shogunate;The Seven";AoE;ST
+Razor;Wolf Boy;4 Stars;Electro;Claymore;Physical DMG Bonus;12789.86;29325;80271;Mondstadt;Male;"On-Field;DPS";;AoE;ST
+Rosaria;Thorny Benevolence;4 Stars;Cryo;Polearm;ATK;13138.67;30124;75892;Mondstadt;Female;"Off-Field;DPS";;ST;AoE
+Sangonomiya Kokomi;Pearl of Wisdom;5 Stars;Hydro;Catalyst;Hydro DMG Bonus;14427.92;28713;70382;Inazuma;Female;"Off-Field;Support;Survivability";"Watatsumi Island;Sangonomiya Clan;Watatsumi Army";AoE;ST
+Sayu;Mujina Ninja;4 Stars;Anemo;Claymore;Elemental Mastery;12673.59;30657;79614;Inazuma;Female;"Off-Field;Survivability";"Shuumatsuban;Yashiro Commission";ST;AoE
+Sethos;Wisdom's Measure;4 Stars;Electro;Bow;Elemental Mastery;10464.43;28525;59838;Sumeru;Male;"On-Field;DPS";"Temple of Silence;Vahumana";AoE;ST
+Shenhe;Lonesome Transcendence;5 Stars;Cryo;Polearm;ATK;13916.39;37210;88903;Liyue;Female;"Off-Field;Support";"Cloud Retainer's Abode;Adepti;Wanmin Restaurant";ST;AoE
+Shikanoin Heizou;Analytical Harmony;4 Stars;Anemo;Catalyst;Anemo DMG Bonus;11394.60;28258;73119;Inazuma;Male;"On-Field;DPS";"Tenryou Commission;Bantan Sango Detective Agency";ST;AoE
+Sigewinne;Wondrous Dragonheir;5 Stars;Hydro;Bow;HP;14296.76;23586;53507;Fontaine;Female;"Off-Field;Support;Survivability";;ST;ST
+Skirk;Void Star;5 Stars;Cryo;Sword;CRIT DMG;13299.92;43949;86351;Another World;Female;"On-Field;DPS";;ST;AoE
+Sucrose;Harmless Sweetie;4 Stars;Anemo;Catalyst;Anemo DMG Bonus;9883.07;21327;75162;Mondstadt;Female;"Off-Field;Support";;AoE;AoE
+Tartaglia;Childe;5 Stars;Hydro;Bow;Hydro DMG Bonus;14034.43;36917;87257;Snezhnaya;Male;"On-Field;DPS";"Fatui;Eleven Fatui Harbingers";ST;AoE
+Thoma;Protector From Afar;4 Stars;Pyro;Polearm;ATK;11045.79;25326;80271;Inazuma;Male;"Off-Field;Survivability";"Yashiro Commission;Kamisato Clan";ST;ST
+Tighnari;Verdant Strider;5 Stars;Dendro;Bow;Dendro DMG Bonus;11621.03;32815;67501;Sumeru;Male;"On-Field;DPS";"Gandharva Ville;Forest Rangers;Amurta";AoE;ST
+Traveler_Anemo;Descender;5 Stars;Anemo;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"On-Field;DPS";;ST;AoE
+Traveler_Dendro;Descender;5 Stars;Dendro;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"Off-Field;DPS";;AoE;AoE
+Traveler_Electro;Descender;5 Stars;Electro;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"Off-Field;Support";;AoE;ST
+Traveler_Geo;Descender;5 Stars;Geo;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"Off-Field;DPS";;ST;AoE
+Traveler_Hydro;Descender;5 Stars;Hydro;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"On-Field;DPS";;ST;AoE
+Traveler_Pyro;Descender;5 Stars;Pyro;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"Off-Field;DPS";;ST;ST
+Traveler_Unaligned;Descender;5 Stars;;Sword;ATK;11,627.14;26659;72973;Another World;Player's Choice;"On-Field;DPS";;;
+Varesa;Strength in Serenity;5 Stars;Electro;Catalyst;CRIT Rate;13601.59;43656;83717;Natlan;Female;"On-Field;DPS";;ST;AoE
+Venti;Windborne Bard;5 Stars;Anemo;Bow;Energy Recharge;11280.01;32229;71617;Mondstadt;Male;"Off-Field;DPS;Support";"Mondstadt;The Seven;Thousand Winds";AoE;AoE
+Wanderer;Eons Adrift;5 Stars;Anemo;Catalyst;CRIT Rate;10886.52;40140;65031;Sumeru;Male;"On-Field;DPS";"None;Vahumana;Fatui;Eleven Fatui Harbingers";ST;AoE
+Wriothesley;Emissary of Solitary Iniquity;5 Stars;Cryo;Catalyst;CRIT DMG;14559.08;38089;81742;Fontaine;Male;"On-Field;DPS";;ST;AoE
+Xiangling;Exquisite Delicacy;4 Stars;Pyro;Polearm;Elemental Mastery;11627.14;28258;71514;Liyue;Female;"Off-Field;DPS";"Wanmin Restaurant;The Crux";ST;AoE
+Xianyun;Passerine Herald;5 Stars;Anemo;Catalyst;ATK;11148.85;41019;61327;Liyue;Female;"Off-Field;Support;Survivability";"Mt. Aocang;Adepti";ST;AoE
+Xiao;Vigilant Yaksha;5 Stars;Anemo;Polearm;CRIT Rate;13640.94;42777;85611;Liyue;Male;"On-Field;DPS";"Liyue Adeptus;Yakshas";ST;AoE
+Xilonen;Ardent Flames Forge the Soul;5 Stars;Geo;Sword;DEF;13286.80;33694;99605;Natlan;Female;"Off-Field;Support;Survivability";;ST;AoE
+Xingqiu;Juvenile Galant;4 Stars;Hydro;Sword;ATK;10929.51;25326;81000;Liyue;Male;"Off-Field;DPS;Survivability";"Feiyun Commerce Guild;Guhua Clan;Yae Publishing House";ST;ST
+Xinyan;Blazing Riff;4 Stars;Pyro;Claymore;ATK;11975.96;31191;85379;Liyue;Female;"Off-Field;Survivability";;AoE;AoE
+Yae Miko;Astute Amusement;5 Stars;Electro;Catalyst;CRIT Rate;11109.50;41605;60915;Inazuma;Female;"Off-Field;DPS";"Grand Narukami Shrine;Yae Publishing House";ST;AoE
+Yanfei;Wise Innocence;4 Stars;Pyro;Catalyst;Pyro DMG Bonus;9999.34;30124;62757;Liyue;Female;"On-Field;DPS";"Yanfei Legal Consultancy;Adepti";ST;AoE
+Yaoyao;Burgeoning Grace;4 Stars;Dendro;Polearm;HP;13138.67;26659;80271;Liyue;Female;"Off-Field;Survivability";"Streetward Rambler's Abode;Adepti";ST;AoE
+Yelan;Valley Orchid;5 Stars;Hydro;Bow;CRIT Rate;15477.22;29885;58693;Liyue;Female;"Off-Field;DPS";"Yanshang Teahouse;Ministry of Civil Affairs";ST;ST
+Yoimiya;Frolicking Flames;5 Stars;Pyro;Bow;CRIT Rate;10886.52;39554;65854;Inazuma;Female;"On-Field;DPS";;ST;AoE
+Yumemizuki Mizuki;Embrace of Enchanting Dreams;5 Stars;Anemo;Catalyst;Elemental Mastery;13640.94;26369;81083;Inazuma;Female;"On-Field;DPS;Survivability";"Inazuma;Aisa Bathhouse";AoE;AoE
+Yun Jin;Stage Lucida;4 Stars;Geo;Polearm;Energy Recharge;11394.60;23993;78519;Liyue;Female;"Off-Field;Support";"Yun-Han Opera Troupe;Heyu Tea House;Yun Family";AoE;ST
+Zhongli;Vago Mundo;5 Stars;Geo;Polearm;Geo DMG Bonus;15739.55;30764;79025;Liyue;Male;"Off-Field;Support;Survivability";"Liyue Harbor;Wangsheng Funeral Parlor;The Seven;Adepti";ST;AoE
